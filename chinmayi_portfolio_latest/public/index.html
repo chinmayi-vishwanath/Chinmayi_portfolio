@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chinmayi V V | AI/ML Engineer & 5G/6G Wireless Researcher</title>
+  <meta name="description" content="Portfolio of Chinmayi V V - AI/ML Engineer & Wireless Communication Researcher with research experience at IIIT-Bangalore in 5G Advanced & 6G Networks.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Interactive 5G/Neural Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar glass-card">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon"><i class="fa-solid fa-atom"></i></span>
+        <span class="logo-text">Chinmayi <span class="logo-highlight">V V</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link active"><i class="fa-solid fa-user-astronaut"></i> About</a></li>
+        <li><a href="#research" class="nav-link"><i class="fa-solid fa-tower-cell"></i> 5G/6G Research</a></li>
+        <li><a href="#skills" class="nav-link"><i class="fa-solid fa-microchip"></i> Skills</a></li>
+        <li><a href="#projects" class="nav-link"><i class="fa-solid fa-diagram-project"></i> Projects</a></li>
+        <li><a href="#experience" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Experience</a></li>
+        <li><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+        <a href="/api/download-resume" class="btn btn-gradient btn-sm" download>
+          <i class="fa-solid fa-file-arrow-down"></i> Resume
+        </a>
+        <button id="mobile-menu-btn" class="mobile-toggle" aria-label="Toggle Mobile Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        
+        <div class="hero-content">
+          <div class="badge-status">
+            <span class="pulse-dot"></span>
+            <span class="badge-text">IIIT-Bangalore 5G/6G Research Intern</span>
+          </div>
+
+          <h1 class="hero-title">
+            Innovating <span class="gradient-text">AI/ML</span> & Next-Gen <span class="gradient-text-alt">5G/6G Networks</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Hi, I'm <strong class="highlight-name">Chinmayi V V</strong>. I bridge Deep Learning & Neural Architectures with 5G Advanced & 6G Wireless Telecommunication Systems.
+          </p>
+
+          <!-- Quick Stats Cards -->
+          <div class="hero-stats-grid">
+            <div class="stat-card glass-card">
+              <div class="stat-number">9.06</div>
+              <div class="stat-label">Cumulative GPA (B.E AI/ML)</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-number">6 Mo</div>
+              <div class="stat-label">5G/6G Research @ IIIT-B</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-number">89%+</div>
+              <div class="stat-label">AI Tumor Diagnostic Accuracy</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-number">4G LTE</div>
+              <div class="stat-label">Private Network Deployed</div>
+            </div>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary btn-glow">
+              <i class="fa-solid fa-rocket"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <i class="fa-solid fa-comments"></i> Get In Touch
+            </a>
+            <a href="https://github.com/chinmayi-vishwanath" target="_blank" rel="noopener" class="btn-icon-link" aria-label="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/chinmayi-v-gowda/" target="_blank" rel="noopener" class="btn-icon-link" aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrapper">
+          <div class="avatar-halo"></div>
+          <div class="avatar-card glass-card">
+            <img src="assets/avatar.jpg" alt="Chinmayi V V Avatar" class="avatar-img" id="avatar-img">
+            <div class="avatar-overlay-badge">
+              <i class="fa-solid fa-certificate"></i> B.E. AI & ML '26
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- IIIT-Bangalore Research Spotlight -->
+    <section id="research" class="research-spotlight-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle"><i class="fa-solid fa-satellite-dish"></i> Featured Research Experience</span>
+          <h2 class="section-title">Wireless Systems Research at <span class="gradient-text">IIIT-Bangalore</span></h2>
+          <p class="section-desc">6-Month Research Internship (Jan 2026 - July 2026) focusing on 5G NR, 6G Architectures, RAN, and Non-Terrestrial Networks.</p>
+        </div>
+
+        <div class="spotlight-card glass-card">
+          <div class="spotlight-grid">
+            <div class="spotlight-info">
+              <div class="spotlight-header-badge">
+                <span class="inst-logo"><i class="fa-solid fa-building-columns"></i></span>
+                <div>
+                  <h3 class="inst-name">International Institute of Information Technology Bangalore</h3>
+                  <span class="inst-role">Project Intern — Wireless Communication Group</span>
+                </div>
+              </div>
+              <p class="spotlight-body">
+                Participated in high-level technical analysis and experimentation for 5G Advanced release standards and 6G conceptual frameworks. Investigated RAN architecture, Non-Terrestrial Networks (NTN), spectrum allocation, and orthogonal frequency-division multiplexing (OFDM).
+              </p>
+              
+              <div class="tech-pill-container">
+                <span class="tech-pill"><i class="fa-solid fa-wifi"></i> 5G NR</span>
+                <span class="tech-pill"><i class="fa-solid fa-satellite"></i> 6G Concepts</span>
+                <span class="tech-pill"><i class="fa-solid fa-network-wired"></i> RAN Architecture</span>
+                <span class="tech-pill"><i class="fa-solid fa-globe"></i> NTN Networks</span>
+                <span class="tech-pill"><i class="fa-solid fa-wave-square"></i> OFDM & Modulation</span>
+                <span class="tech-pill"><i class="fa-solid fa-chart-line"></i> Spectrum Utilization</span>
+              </div>
+            </div>
+
+            <div class="spotlight-metrics-grid">
+              <div class="spotlight-metric-box">
+                <div class="metric-icon"><i class="fa-solid fa-tower-cell"></i></div>
+                <div class="metric-val">5G NR</div>
+                <div class="metric-desc">RAN & Protocol Analysis</div>
+              </div>
+              <div class="spotlight-metric-box">
+                <div class="metric-icon"><i class="fa-solid fa-satellite"></i></div>
+                <div class="metric-val">NTN</div>
+                <div class="metric-desc">Non-Terrestrial Networks</div>
+              </div>
+              <div class="spotlight-metric-box">
+                <div class="metric-icon"><i class="fa-solid fa-wave-square"></i></div>
+                <div class="metric-val">OFDM</div>
+                <div class="metric-desc">Modulation & Spectrum</div>
+              </div>
+              <div class="spotlight-metric-box">
+                <div class="metric-icon"><i class="fa-solid fa-file-contract"></i></div>
+                <div class="metric-val">Docs</div>
+                <div class="metric-desc">Research Papers & Specs</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix Section -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle"><i class="fa-solid fa-gears"></i> Technical Stack</span>
+          <h2 class="section-title">Core Competencies & <span class="gradient-text">Skill Matrix</span></h2>
+        </div>
+
+        <div class="skills-tabs">
+          <button class="tab-btn active" data-category="all">All Skills</button>
+          <button class="tab-btn" data-category="wireless">Wireless & 5G/6G</button>
+          <button class="tab-btn" data-category="aiml">AI & Deep Learning</button>
+          <button class="tab-btn" data-category="fullstack">Web & Frameworks</button>
+          <button class="tab-btn" data-category="tools">Tools & DevOps</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase Section -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle"><i class="fa-solid fa-code"></i> Real-World Implementations</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-desc">Hands-on applications combining cellular network deployment, computer vision, deep learning, and Docker containerization.</p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Timeline -->
+    <section id="experience" class="timeline-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle"><i class="fa-solid fa-timeline"></i> Track Record</span>
+          <h2 class="section-title">Education & <span class="gradient-text">Milestones</span></h2>
+        </div>
+
+        <div class="timeline-wrapper">
+          
+          <div class="timeline-item left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Jan 2026 - July 2026</span>
+              <h3 class="timeline-title">Project Intern — 5G/6G Wireless Systems</h3>
+              <h4 class="timeline-subtitle">International Institute of Information Technology Bangalore (IIIT-B)</h4>
+              <p>Research internship focusing on 5G NR RAN architecture, Non-Terrestrial Networks (NTN), wireless protocol evaluation, and spectrum optimization.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Dec 2022 - 2026</span>
+              <h3 class="timeline-title">Bachelor of Engineering (B.E.) — AI & Machine Learning</h3>
+              <h4 class="timeline-subtitle">MS Engineering College, Bengaluru (CGPA: 9.06 / 10)</h4>
+              <p>Specialized in Artificial Intelligence, Deep Neural Networks, Computer Vision, Signal Processing, Data Structures, and Software Architecture.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2020 - 2022</span>
+              <h3 class="timeline-title">Pre-University Education (PCMB)</h3>
+              <h4 class="timeline-subtitle">Brilliant PU College, Hassan (Score: 91.3%)</h4>
+              <p>Completed pre-university education with high distinction in Physics, Chemistry, Mathematics, and Biology.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle"><i class="fa-solid fa-award"></i> Professional Validation</span>
+          <h2 class="section-title">Certifications & <span class="gradient-text">Honors</span></h2>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-card glass-card">
+            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="cert-info">
+              <h3>Advanced Digital Design & Future Wireless Comm</h3>
+              <p class="cert-issuer">Issued by IIIT-Bangalore (IIIT-B) • March 2026</p>
+              <p class="cert-text">Specialized training in next-gen wireless communication protocols, digital design, and 5G/6G signal processing.</p>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <div class="cert-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="cert-info">
+              <h3>Infosys Springboard Certifications</h3>
+              <p class="cert-issuer">Issued by Infosys Springboard</p>
+              <p class="cert-text">Validated expertise in modern software engineering, Python programming, database management, and cloud basics.</p>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <div class="cert-icon"><i class="fa-solid fa-trophy"></i></div>
+            <div class="cert-info">
+              <h3>EPOCH '26 Grand National Hackathon</h3>
+              <p class="cert-issuer">National Hackathon Certificate of Participation</p>
+              <p class="cert-text">Participated in building rapid innovative technical solutions under high-tempo competition environments.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Interactive Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+          <h2 class="section-title">Let's Connect & <span class="gradient-text">Collaborate</span></h2>
+          <p class="section-desc">Open for research opportunities, AI/ML engineering roles, and wireless network innovations.</p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Info Cards -->
+          <div class="contact-info-column">
+            <div class="info-card glass-card">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <h4>Email Address</h4>
+                <a href="mailto:chinmayivishwanathgowda@gmail.com" class="info-link">chinmayivishwanathgowda@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="info-card glass-card">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <h4>Phone Number</h4>
+                <a href="tel:+917676174764" class="info-link">+91 7676174764</a>
+              </div>
+            </div>
+
+            <div class="info-card glass-card">
+              <div class="info-icon"><i class="fa-brands fa-linkedin"></i></div>
+              <div>
+                <h4>LinkedIn Profile</h4>
+                <a href="https://www.linkedin.com/in/chinmayi-v-gowda/" target="_blank" rel="noopener" class="info-link">linkedin.com/in/chinmayi-v-gowda/</a>
+              </div>
+            </div>
+
+            <div class="info-card glass-card">
+              <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <h4>GitHub Portfolio</h4>
+                <a href="https://github.com/chinmayi-vishwanath" target="_blank" rel="noopener" class="info-link">github.com/chinmayi-vishwanath</a>
+              </div>
+            </div>
+
+            <div class="info-card glass-card">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h4>Location</h4>
+                <p class="info-text">Whitefield, Bengaluru, KA - 560066</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-column glass-card">
+            <form id="contact-form">
+              <h3 class="form-title">Send a Direct Message</h3>
+
+              <div class="form-group">
+                <label for="form-name">Your Full Name *</label>
+                <input type="text" id="form-name" name="name" required placeholder="e.g. Dr. John Doe">
+              </div>
+
+              <div class="form-group">
+                <label for="form-email">Your Email Address *</label>
+                <input type="email" id="form-email" name="email" required placeholder="e.g. john@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" name="subject" placeholder="e.g. AI / 5G Research Opportunity">
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message Details *</label>
+                <textarea id="form-message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-glow w-100" id="form-submit-btn">
+                <i class="fa-solid fa-paper-plane"></i> Send Message to Express API
+              </button>
+
+              <div id="form-status" class="form-status-msg"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-icon"><i class="fa-solid fa-atom"></i></span>
+          <span class="logo-text">Chinmayi <span class="logo-highlight">V V</span></span>
+        </a>
+        <p>AI/ML Engineer & 5G/6G Wireless Systems Researcher.</p>
+      </div>
+
+      <div class="footer-copy">
+        <p>&copy; 2026 Chinmayi V V. Built with Express API & Modern HTML5/CSS3.</p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://github.com/chinmayi-vishwanath" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/chinmayi-v-gowda/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:chinmayivishwanathgowda@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal View Container for Project Details -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-card glass-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+      <div id="modal-content">
+        <!-- Content inserted dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
